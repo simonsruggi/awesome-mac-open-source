@@ -990,6 +990,12 @@
     "description": "Free PDF editor for macOS with annotations, form filling and signatures"
   },
   {
+    "name": "FileCat",
+    "repo": "benny-cz/FileCat",
+    "category": "files",
+    "description": "Multi-panel file manager with built-in viewers (macOS 26+ on Apple silicon, preview)"
+  },
+  {
     "name": "Frink",
     "repo": "benord-labs/frink",
     "category": "ai",
