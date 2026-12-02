@@ -3768,6 +3768,12 @@
     "description": "HandBrake is a video transcoder available for Linux, Mac, and Windows"
   },
   {
+    "name": "EasyAlias",
+    "repo": "hannesgnann-hub/easyalias",
+    "category": "developer",
+    "description": "Manage shell aliases and multi-step terminal automations with schedules and global hotkeys"
+  },
+  {
     "name": "Vesalius",
     "repo": "haplollc/Vesalius",
     "category": "developer",
