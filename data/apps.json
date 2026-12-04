@@ -1003,7 +1003,7 @@
   },
   {
     "name": "Scrollr",
-    "repo": "atuuuuuuu/Scrollr",
+    "repo": "atuuuuuuu/Wheelie",
     "category": "productivity",
     "description": "Open-source menu bar tool that reverses scroll direction for external mice only, so the trackpad keeps natural scrolling, with an on/off switch per mouse"
   },
@@ -1164,12 +1164,6 @@
     "description": "Free PDF editor for macOS with annotations, form filling and signatures"
   },
   {
-    "name": "FileCat",
-    "repo": "benny-cz/FileCat",
-    "category": "files",
-    "description": "Multi-panel file manager with tabs and built-in text, hex, image, PDF, HTML and Markdown viewers"
-  },
-  {
     "name": "Frink",
     "repo": "benord-labs/frink",
     "category": "ai",
@@ -1219,7 +1213,7 @@
   },
   {
     "name": "Betaflight Configurator",
-    "repo": "betaflight/betaflight-configurator",
+    "repo": "betaflight/betaflight-app",
     "category": "utilities",
     "description": "Cross platform configuration tool for the Betaflight firmware"
   },
@@ -2242,6 +2236,12 @@
     "repo": "DenBeke/YouTube-Downloader-for-macOS",
     "category": "downloads",
     "description": "Simple menu bar app to download YouTube movies on your Mac. I wrote this as a test project to learn more about app development on macOS"
+  },
+  {
+    "name": "Better Wacom",
+    "repo": "DenisVisualStudio/Better-Wacom",
+    "category": "productivity",
+    "description": "Per-app ExpressKeys, long-press actions and multi-mode dials for the Wacom Intuos Pro M (2025, PTK-670), running next to the official driver"
   },
   {
     "name": "SystemEQ for Mac",
@@ -5094,12 +5094,6 @@
     "description": "JustTags in a macOS app for working with BERTLV EMV tags"
   },
   {
-    "name": "Destiny Release Verifier",
-    "repo": "karany97/destiny",
-    "category": "security",
-    "description": "Open-source MIT CLI for offline macOS Developer ID notarization, Sparkle Ed25519 signature, and CycloneDX 1.6 SBOM verification"
-  },
-  {
     "name": "Rusty Inbox",
     "repo": "karem505/rusty-inbox",
     "category": "email",
@@ -5946,6 +5940,12 @@
     "description": "Notarization status monitoring tool for macOS, supporting multiple developer accounts"
   },
   {
+    "name": "MacPacker",
+    "repo": "MacPacker/MacPacker",
+    "category": "utilities",
+    "description": "Archive manager for macOS. Preview (nested) archives without extracting them. Extract single files"
+  },
+  {
     "name": "MacPass",
     "repo": "MacPass/MacPass",
     "category": "utilities",
@@ -6324,16 +6324,16 @@
     "description": "Imagine is a desktop app for compression of PNG and JPEG, with a modern and friendly UI"
   },
   {
+    "name": "Lumela",
+    "repo": "mert-turkoglu/lumela",
+    "category": "images",
+    "description": "Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then beautifies the shot"
+  },
+  {
     "name": "MusicBrainz Picard",
     "repo": "metabrainz/picard",
     "category": "video",
     "description": "Cross-platform music tagger written in Python"
-  },
-  {
-    "name": "Openbar",
-    "repo": "MF-DEEV/OpenBar",
-    "category": "menubar",
-    "description": "Puts Claude Code, Codex and other coding agent sessions in the notch, where you can allow tool calls with the diff in view, answer questions and send replies, plus an optional menu bar toolkit"
   },
   {
     "name": "Corona Tracker",
@@ -6816,12 +6816,6 @@
     "description": "Blazingly fast, customisable multi tool, application launcher"
   },
   {
-    "name": "Better Wacom",
-    "repo": "myyccccc/Better-Wacom",
-    "category": "productivity",
-    "description": "Per-app ExpressKeys, long-press actions and multi-mode dials for the Wacom Intuos Pro M (2025, PTK-670), running next to the official driver"
-  },
-  {
     "name": "Clocker",
     "repo": "n0shake/clocker",
     "category": "productivity",
@@ -6868,30 +6862,6 @@
     "repo": "nbolar/PlayStatus",
     "category": "menubar",
     "description": "PlayStatus is a macOS app that allows the control of Spotify and iTunes music playback from the menu bar"
-  },
-  {
-    "name": "NeatEditor",
-    "repo": "NeatMacApps/NeatEditor",
-    "category": "editors",
-    "description": "Fast, native macOS plain-text editor for distraction-free writing"
-  },
-  {
-    "name": "MacResourceMonitor",
-    "repo": "NeatMacApps/NeatMonitor",
-    "category": "menubar",
-    "description": "Menu bar CPU monitor to see which process is eating CPU and terminate it directly"
-  },
-  {
-    "name": "NeatPaste",
-    "repo": "NeatMacApps/NeatPaste",
-    "category": "productivity",
-    "description": "Clean, lightweight native clipboard manager for macOS"
-  },
-  {
-    "name": "HandySwitch",
-    "repo": "NeatMacApps/NeatSwitch",
-    "category": "menubar",
-    "description": "Lightweight menu bar toggles for dark mode, prevent sleep, and scroll direction"
   },
   {
     "name": "SwiftMTP",
@@ -8802,12 +8772,6 @@
     "description": "Open-source Touch Bar replacement with animated Ukrainian embroidery, weather forecast, and system controls"
   },
   {
-    "name": "MacPacker",
-    "repo": "sarensw/MacPacker",
-    "category": "utilities",
-    "description": "Archive manager for macOS. Preview (nested) archives without extracting them. Extract single files"
-  },
-  {
     "name": "Verticar",
     "repo": "sarogreco/Verticar",
     "category": "menubar",
@@ -10230,12 +10194,6 @@
     "description": "Notebook viewer for macOS"
   },
   {
-    "name": "Lumela",
-    "repo": "tw4/lumela",
-    "category": "images",
-    "description": "Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then beautifies the shot"
-  },
-  {
     "name": "MiaoYan",
     "repo": "tw93/MiaoYan",
     "category": "notes",
@@ -10816,6 +10774,12 @@
     "repo": "writronic/MaCursor",
     "category": "system",
     "description": "Custom cursor themes for macOS. Replace any system cursor with custom artwork, with 75+ ready-to-apply themes and Windows .cur/.ani import"
+  },
+  {
+    "name": "Openbar",
+    "repo": "wrr-studio/OpenBar",
+    "category": "menubar",
+    "description": "Puts Claude Code, Codex and other coding agent sessions in the notch, where you can allow tool calls with the diff in view, answer questions and send replies, plus an optional menu bar toolkit"
   },
   {
     "name": "Kap",
