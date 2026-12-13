@@ -7290,6 +7290,12 @@
     "description": "Open-source AI-assisted novel writing desktop app with chapter management, world-building, characters, and timeline. The AI agent writes directly into your project"
   },
   {
+    "name": "Textida",
+    "repo": "nks-hub/textida",
+    "category": "editors",
+    "description": "Edits files larger than RAM, with text, hex, and Markdown views"
+  },
+  {
     "name": "Nmap",
     "repo": "nmap/nmap",
     "category": "utilities",
