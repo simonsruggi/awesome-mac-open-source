@@ -3990,6 +3990,12 @@
     "description": "Capture any area or select text to translate instantly, fully on-device with Apple Vision OCR and Apple Translation"
   },
   {
+    "name": "OSX Stats Nano",
+    "repo": "hefeicoder/osx_stats_nano",
+    "category": "menubar",
+    "description": "Lightweight CPU, memory, GPU and network monitor with four menu bar layouts"
+  },
+  {
     "name": "AudioSmith",
     "repo": "hehehai/AudioSmith",
     "category": "audio",
