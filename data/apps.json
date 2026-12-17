@@ -7854,6 +7854,12 @@
     "description": "A MenuBar app to automatically audit your Mac for basic security hygiene"
   },
   {
+    "name": "SpaceO",
+    "repo": "ParthJadhav/SpaceO",
+    "category": "ai",
+    "description": "Gives AI agents their own virtual displays to use native Mac apps while you work on your desktop"
+  },
+  {
     "name": "PasteBar",
     "repo": "PasteBar/PasteBarApp",
     "category": "productivity",
