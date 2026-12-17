@@ -7854,6 +7854,12 @@
     "description": "A MenuBar app to automatically audit your Mac for basic security hygiene"
   },
   {
+    "name": "Verve",
+    "repo": "ParthJadhav/Verve",
+    "category": "productivity",
+    "description": "Keyboard launcher for apps, files and folders with a built-in calculator"
+  },
+  {
     "name": "PasteBar",
     "repo": "PasteBar/PasteBarApp",
     "category": "productivity",
