@@ -11650,5 +11650,11 @@
     "repo": "zzunkie/yardlet",
     "category": "ai",
     "description": "Open-source app for running Codex, Claude Code and other coding agent CLIs side by side in one window, using each agent's own sign-in and session history"
+  },
+  {
+    "name": "Supervisor",
+    "repo": "ParthJadhav/Supervisor",
+    "category": "ai",
+    "description": "Arrange multiple Claude Code sessions on a canvas and assign each one a project folder"
   }
 ]
