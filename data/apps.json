@@ -1698,6 +1698,12 @@
     "description": "Dynamic Peninsula for macOS, focusing on window switching, notifications, and file storage"
   },
   {
+    "name": "uvim",
+    "repo": "celve/uvim",
+    "category": "keyboard",
+    "description": "System-wide Vim mode for macOS text fields, with operators, motions, counts, registers, search and dot repeat"
+  },
+  {
     "name": "ChordDetector",
     "repo": "cemolcay/ChordDetector",
     "category": "audio",
