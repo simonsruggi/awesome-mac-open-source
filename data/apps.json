@@ -7860,6 +7860,12 @@
     "description": "Limitless, Free Clipboard Manager for Mac and Windows"
   },
   {
+    "name": "Selective Remote",
+    "repo": "PastFly/Selective-Remote",
+    "category": "network",
+    "description": "Native macOS workspace for RDP on selected displays, SSH, SFTP and port forwarding"
+  },
+  {
     "name": "Lantern",
     "repo": "patrickgwsmith/Lantern",
     "category": "developer",
