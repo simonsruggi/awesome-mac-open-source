@@ -994,6 +994,7 @@ _Last refresh: 2026-12-07_
 - **[Minute](https://github.com/mraza007/minute)** — Records meetings without a bot, transcribes them on-device with Whisper, labels speakers, and writes summaries and action items with a local LLM. ⭐ 33 · 🕒 2026-12
 - **[Loam](https://github.com/Azilone/Loam.md)** — Markdown notebook where every feature is a plugin, with notes kept as plain files on your disk. ⭐ 28 · 🕒 2026-11
 - **[Earnote](https://github.com/louiskl/Earnote)** — Records lectures, meetings and calls, transcribes them locally with Whisper and writes structured notes with an on-device AI model. ⭐ 21 · 🕒 2026-11
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 **[⬆ back to top](#contents)**
 
