@@ -7494,6 +7494,12 @@
     "description": "Clipboard manager with a Paste-style panel, pins, search operators, paste stack and rich previews"
   },
   {
+    "name": "Nault",
+    "repo": "Nault/Nault",
+    "category": "finance",
+    "description": "Client-side signing wallet for the Nano (XNO) cryptocurrency, with Ledger hardware wallet support and a choice of node RPC backend"
+  },
+  {
     "name": "NexQ",
     "repo": "naxhq/NexQ",
     "category": "productivity",
