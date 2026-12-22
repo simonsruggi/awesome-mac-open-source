@@ -2322,6 +2322,12 @@
     "description": "Set local videos as desktop wallpapers"
   },
   {
+    "name": "Proxy Workbench",
+    "repo": "DavidVoitenko/proxy-workbench",
+    "category": "network",
+    "description": "Finds free proxies, checks them on the site you need and lets you use them right away"
+  },
+  {
     "name": "Stockfish",
     "repo": "daylen/stockfish-mac",
     "category": "games",
