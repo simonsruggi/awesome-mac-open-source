@@ -1770,6 +1770,12 @@
     "description": "Dynamic Peninsula for macOS, focusing on window switching, notifications, and file storage"
   },
   {
+    "name": "uvim",
+    "repo": "celve/uvim",
+    "category": "keyboard",
+    "description": "System-wide Vim mode for macOS text fields, with operators, motions, counts, registers, search and dot repeat"
+  },
+  {
     "name": "ChordDetector",
     "repo": "cemolcay/ChordDetector",
     "category": "audio",
@@ -4234,6 +4240,12 @@
     "repo": "hcmhcs/screenTranslate",
     "category": "utilities",
     "description": "Capture any area or select text to translate instantly, fully on-device with Apple Vision OCR and Apple Translation"
+  },
+  {
+    "name": "OSX Stats Nano",
+    "repo": "hefeicoder/osx_stats_nano",
+    "category": "menubar",
+    "description": "Lightweight CPU, memory, GPU and network monitor with four menu bar layouts"
   },
   {
     "name": "AudioSmith",
@@ -7398,6 +7410,12 @@
     "description": "Disk Usage/Free Utility - a better 'df' alternative"
   },
   {
+    "name": "MLX Stack",
+    "repo": "mukhanov/mlx-stack",
+    "category": "ai",
+    "description": "Menu-bar app that runs local MLX and GGUF models and serves them to coding agents over localhost APIs"
+  },
+  {
     "name": "Mullvad VPN",
     "repo": "mullvad/mullvadvpn-app",
     "category": "network",
@@ -8352,10 +8370,22 @@
     "description": "Gives AI agents their own virtual displays to use native Mac apps while you work on your desktop"
   },
   {
+    "name": "Verve",
+    "repo": "ParthJadhav/Verve",
+    "category": "productivity",
+    "description": "Keyboard launcher for apps, files and folders with a built-in calculator"
+  },
+  {
     "name": "PasteBar",
     "repo": "PasteBar/PasteBarApp",
     "category": "productivity",
     "description": "Limitless, Free Clipboard Manager for Mac and Windows"
+  },
+  {
+    "name": "Selective Remote",
+    "repo": "PastFly/Selective-Remote",
+    "category": "network",
+    "description": "Native macOS workspace for RDP on selected displays, SSH, SFTP and port forwarding"
   },
   {
     "name": "Lantern",
@@ -11118,6 +11148,12 @@
     "description": "Local Whisper-based speech-to-text with a global hotkey"
   },
   {
+    "name": "Desktop Video Wallpaper",
+    "repo": "TzJ2006/desktop-video-wallpaper-for-mac",
+    "category": "wallpapers",
+    "description": "Set a different video, GIF, image or web page as the wallpaper on each display"
+  },
+  {
     "name": "HeyMate",
     "repo": "UmarSiddiqui/heymate",
     "category": "menubar",
@@ -12370,5 +12406,11 @@
     "repo": "zzunkie/yardlet",
     "category": "ai",
     "description": "Open-source app for running Codex, Claude Code and other coding agent CLIs side by side in one window, using each agent's own sign-in and session history"
+  },
+  {
+    "name": "Supervisor",
+    "repo": "ParthJadhav/Supervisor",
+    "category": "ai",
+    "description": "Arrange multiple Claude Code sessions on a canvas and assign each one a project folder"
   }
 ]
