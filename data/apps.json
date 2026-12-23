@@ -11112,6 +11112,12 @@
     "description": "Local Whisper-based speech-to-text with a global hotkey"
   },
   {
+    "name": "Desktop Video Wallpaper",
+    "repo": "TzJ2006/desktop-video-wallpaper-for-mac",
+    "category": "wallpapers",
+    "description": "Set a different video, GIF, image or web page as the wallpaper on each display"
+  },
+  {
     "name": "HeyMate",
     "repo": "UmarSiddiqui/heymate",
     "category": "menubar",
