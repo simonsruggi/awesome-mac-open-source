@@ -5742,6 +5742,12 @@
     "description": "No-fuss time management"
   },
   {
+    "name": "ClipStash Pro",
+    "repo": "kiku-jw/ClipStash",
+    "category": "menubar",
+    "description": "Search clipboard history and export selected clips to a Markdown file"
+  },
+  {
     "name": "FromScratch",
     "repo": "Kilian/fromscratch",
     "category": "notes",
