@@ -3672,6 +3672,12 @@
     "description": "Route specific domains and services around your corporate VPN while keeping the rest of your traffic protected"
   },
   {
+    "name": "VoxCarrel",
+    "repo": "gemglobalventures/voxcarrel",
+    "category": "reading",
+    "description": "Library manager for audiobooks, ebooks and comics, with one entry per book and a review before files move"
+  },
+  {
     "name": "TouchBar Layers",
     "repo": "Genesius001/touchbar-layers",
     "category": "keyboard",
