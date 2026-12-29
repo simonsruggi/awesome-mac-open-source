@@ -10962,6 +10962,12 @@
     "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts"
   },
   {
+    "name": "Zenith Player",
+    "repo": "tonieninja/zenith-player",
+    "category": "audio",
+    "description": "YouTube Music player with synced lyrics, karaoke and an equalizer, written in Rust"
+  },
+  {
     "name": "AnyBar",
     "repo": "tonsky/AnyBar",
     "category": "menubar",
