@@ -10470,6 +10470,12 @@
     "description": "Open-source launcher with Raycast-compatible extensions, voice workflows, text-to-speech, memory, and AI actions"
   },
   {
+    "name": "SuperCI",
+    "repo": "supercorp-ai/superci",
+    "category": "menubar",
+    "description": "Run GitHub Actions and GitLab CI jobs in fresh virtual machines on your Mac"
+  },
+  {
     "name": "Tameo",
     "repo": "supergodak/tameo",
     "category": "productivity",
