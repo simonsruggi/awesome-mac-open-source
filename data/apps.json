@@ -9840,6 +9840,12 @@
     "description": "A cross-platform hardware monitor with real-time metrics, historical insights, and a customizable dashboard"
   },
   {
+    "name": "Nuttle",
+    "repo": "shiyue1250/nuttle",
+    "category": "notes",
+    "description": "Keeps the posts, chats and videos you open in a searchable local library that AI assistants can read over MCP"
+  },
+  {
     "name": "macOrganizer",
     "repo": "shubhambatra3019/macOrganizer",
     "category": "productivity",
